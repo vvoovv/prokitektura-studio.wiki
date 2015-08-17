@@ -46,7 +46,6 @@ Set a desired snapping type (*Vertex* is the most udeful)
 
 
 ### Starting a wall
-
 Set the top view `NUM7` and orthographic projection `NUM5`.
 
 Activating snapping `SHIFT` + `TAB` and setting snapping to vertices `CTRL` + `SHIFT` + `TAB` + `2` may be a useful step
@@ -58,10 +57,25 @@ Set the 3D cursor to a desired location where the wall should begin. There are a
 * Enter desired coordinates in the properties panel `N`, **3D Cursor** section
 * If the wall should be started from a Blender object (e.g. EMPTY), select the Blender object with the right mouse button and press `SHIFT` + `S` + `7`
 
-Position the mouse cursor to the left, to the rigth, above or below the 3D cursor, depending on the desired direction of the wall
+Position the mouse cursor approximately at a desired location of the other end of the initial wall segment.
 
 Press `E` to start the wall. The initial wall segment with movable end will appear.
 
-Position the other end of the wall at a desired location. The other end is originally constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
+Position the other end of the wall segment at the desired location. The other end is originally constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
 
-Press the left mouse button to fix the other end of the wall at the desired location.
+Press the left mouse button to fix the other end of the wall segment at the desired location.
+
+
+### Extending the wall
+Select a Blender EMPTY object at either open end of the wall with the right mouse button
+
+Position the mouse cursor approximately at a desired location of the new end of the wall.
+
+Press `D` to extend the wall. The new wall segment with movable end will appear. If the previous wall segment was parallel to either X or Y axes, the new wall segment will be perpendicular to the previous one and the end of the new wall segment will be constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
+
+Press the left mouse button to fix the end of the new wall segment at the desired location.
+
+### Completing the wall
+Select a Blender EMPTY object belonging to the wall
+
+Press `Q` to complete the wall
