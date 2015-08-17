@@ -1,3 +1,4 @@
+## General notes
 ### Useful keys
 `Z` <br>
 Toggle wireframe view
@@ -44,7 +45,7 @@ Set a desired snapping type (*Vertex* is the most udeful)
 
 * Load a desired collection of presets:
 
-
+## Walls
 ### Starting a wall
 Set the top view `NUM7` and orthographic projection `NUM5`.
 
@@ -61,9 +62,9 @@ Position the mouse cursor approximately at a desired location of the other end o
 
 Press `E` to start the wall. The initial wall segment with movable end will appear.
 
-Position the other end of the wall segment at the desired location. The other end is originally constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
+Position the opposite end of the wall segment at the desired location. The opposite end is originally constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
 
-Press the left mouse button to fix the other end of the wall segment at the desired location.
+Press the left mouse button to fix the opposite end of the wall segment at the desired location.
 
 
 ### Extending the wall
