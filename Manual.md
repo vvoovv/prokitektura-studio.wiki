@@ -45,7 +45,7 @@ Set a desired snapping type (*Vertex* is the most udeful)
 
 * Load a desired collection of presets:
 
-## Walls
+## Wall
 ### Starting a wall
 Set the top view `NUM7` and orthographic projection `NUM5`.
 
@@ -80,3 +80,30 @@ Press the left mouse button to fix the end of the new wall segment at the desire
 Select a Blender EMPTY object belonging to the wall
 
 Press `Q` to complete the wall
+
+## Floor
+
+A floor can be created only for one or more floor segments created in advance
+
+### A floor for a single wall
+Select a Blender EMPTY object belonging to the wall segment.
+
+Press **Make a floor for the wall** button to create a floor for the wall segment
+
+Use the following operations for complex case, e.g. a common floor for two or more wall segments
+
+### Starting a floor
+Select a Blender EMPTY object belonging to a wall segment.
+
+Press `F` to start the floor.
+
+### Continuing the floor
+
+Select another Blender EMPTY object belonging to a new wall segment or to the same one as the previously selected Blender EMPTY object. For the latter case the Blender EMPTY objects need not to be adjacent.
+
+Press `F` again to continue the floor for the selected Blender EMPTY object. Blue outline for the floor will be drawn. If the selected Blender EMPTY object belongs to the same wall segment as the previously selected Blender EMPTY object and the those two Blender EMPTY objects are not adjacent, the points located between them will be included to the floor automatically.
+
+### Finishing the floor
+Select a Blender EMPTY object that was already included to the floor before or just keep a Blender EMPTY object selected.
+
+Press `F` again to finish the floor. The blue outline will disappear and a polygon for the floor will be created.
