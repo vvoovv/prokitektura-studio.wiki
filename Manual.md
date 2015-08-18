@@ -91,6 +91,11 @@ Position the mouse cursor approximately at a desired location of the new end of 
 
 Press `D` to extend the wall. The new wall segment with movable end will appear. If the previous wall segment was parallel to either X or Y axes, the new wall segment will be perpendicular to the previous one and the end of the new wall segment will be constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
 
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/extending_1.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/extending_2.png)
+<br>Extending the wall.
+***
+
 Press the left mouse button to fix the end of the new wall segment at the desired location.
 
 ### Completing the wall
