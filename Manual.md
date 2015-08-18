@@ -125,6 +125,10 @@ Select another Blender EMPTY object belonging to a new wall segment or to the sa
 
 Press `F` again to continue the floor for the selected Blender EMPTY object. Blue outline for the floor will be drawn. If the selected Blender EMPTY object belongs to the same wall segment as the previously selected Blender EMPTY object and the those two Blender EMPTY objects are not adjacent, the points located between them will be included to the floor automatically.
 
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/floor_outline.png)
+<br>Blue floor outline before finishing the floor which is composed of two wall segments.
+***
+
 ### Finishing the floor
 Select a Blender EMPTY object that was already included to the floor before or just keep a Blender EMPTY object selected.
 
