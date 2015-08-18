@@ -58,7 +58,7 @@ Set the 3D cursor to a desired location where the wall should begin. There are a
 * Enter desired coordinates in the properties panel `N`, **3D Cursor** section
 * If the wall should be started from a Blender object (e.g. EMPTY), select the Blender object with the right mouse button and press `SHIFT` + `S` + `7`
 
-Position the mouse cursor approximately at a desired location of the other end of the initial wall segment.
+Position the mouse cursor approximately at a desired location of the opposite end of the initial wall segment.
 
 Press `E` to start the wall. The initial wall segment with the movable end will appear.
 
@@ -105,28 +105,28 @@ Press `Q` to complete the wall
 
 ## Floor
 
-A floor can be created only for one or more floor segments created in advance
+A floor can be created only for one or more wall parts created in advance
 
 ### A floor for a single wall
-Select a Blender EMPTY object belonging to the wall segment.
+Select a Blender EMPTY object belonging to the wall.
 
-Press **Make a floor for the wall** button to create a floor for the wall segment
+Press **Make a floor for the wall** button to create a floor for the wall.
 
-Use the following operations for complex case, e.g. a common floor for two or more wall segments
+Use the following operations for complex case, e.g. a common floor for two or more walls
 
 ### Starting a floor
-Select a Blender EMPTY object belonging to a wall segment.
+Select a Blender EMPTY object belonging to a wall.
 
 Press `F` to start the floor.
 
 ### Continuing the floor
 
-Select another Blender EMPTY object belonging to a new wall segment or to the same one as the previously selected Blender EMPTY object. For the latter case the Blender EMPTY objects need not to be adjacent.
+Select another Blender EMPTY object belonging to a new wall or to the same one as the previously selected Blender EMPTY object. For the latter case the Blender EMPTY objects need not to be adjacent.
 
-Press `F` again to continue the floor for the selected Blender EMPTY object. Blue outline for the floor will be drawn. If the selected Blender EMPTY object belongs to the same wall segment as the previously selected Blender EMPTY object and the those two Blender EMPTY objects are not adjacent, the points located between them will be included to the floor automatically.
+Press `F` again to continue the floor for the selected Blender EMPTY object. Blue outline for the floor will be drawn. If the selected Blender EMPTY object belongs to the same wall as the previously selected Blender EMPTY object and the those two Blender EMPTY objects are not adjacent, the points located between them will be included to the floor automatically.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/floor_outline.png)
-<br>Blue floor outline before finishing the floor which is composed of two wall segments.
+<br>Blue floor outline before finishing the floor which is composed of two walls.
 ***
 
 ### Finishing the floor
