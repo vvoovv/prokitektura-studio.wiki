@@ -60,7 +60,24 @@ Set the 3D cursor to a desired location where the wall should begin. There are a
 
 Position the mouse cursor approximately at a desired location of the other end of the initial wall segment.
 
-Press `E` to start the wall. The initial wall segment with movable end will appear.
+Press `E` to start the wall. The initial wall segment with the movable end will appear.
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_above_1.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_above_2.png)
+<br>The mouse cursor is above the 3D cursor. The resulting initial wall segment.
+***
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_below_1.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_below_2.png)
+<br>The mouse cursor is below the 3D cursor. The resulting initial wall segment.
+***
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_left_1.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_left_2.png)
+<br>The mouse cursor is to the left from the 3D cursor. The resulting initial wall segment.
+***
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_right_1.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_right_2.png)
+<br>The mouse cursor is to the right from the 3D cursor. The resulting initial wall segment.
+***
 
 Position the opposite end of the wall segment at the desired location. The opposite end is originally constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
 
