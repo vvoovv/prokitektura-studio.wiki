@@ -1,4 +1,9 @@
 ## General notes
+
+The main panel is located in the **Properties** area, at the bottom part of the **Scene** tab:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/main_panel.png)
+
 ### Useful keys
 `Z` <br>
 Toggle wireframe view
