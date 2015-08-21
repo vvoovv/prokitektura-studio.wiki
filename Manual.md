@@ -41,7 +41,7 @@ hide a 3D manipulator widget
 Toggle snapping for transformation.
 
 * `CTRL` + `SHIFT` + `TAB` <br>
-Set a desired snapping type (*Vertex* is the most udeful)
+Set a desired snapping type (*Vertex* is the most useful)
 
 * Load a desired collection of presets:
 
