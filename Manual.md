@@ -4,7 +4,11 @@ The main panel is located in the **Properties** area, at the bottom part of the 
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/main_panel.png)
 
-### Useful keys
+A panel for settings of an active item is located in the **Properties** area, at the bottom part of the **Object** tab:
+
+![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/item_panel.png)
+
+### Useful standard Blender keys
 `Z` <br>
 Toggle wireframe view
 
@@ -65,7 +69,7 @@ Set the 3D cursor to a desired location where the wall should begin. There are a
 
 Position the mouse cursor approximately at a desired location of the opposite end of the initial wall segment.
 
-Press `E` to start the wall. The initial wall segment with the movable end will appear.
+Press `D` to start the wall. The initial wall segment with the movable end will appear.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_above_1.png)
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_above_2.png)
@@ -94,7 +98,7 @@ Select a Blender EMPTY object at either open end of the wall with the right mous
 
 Position the mouse cursor approximately at a desired location of the new end of the wall.
 
-Press `D` to extend the wall. The new wall segment with movable end will appear. If the previous wall segment was parallel to either X or Y axes, the new wall segment will be perpendicular to the previous one and the end of the new wall segment will be constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
+Press `E` to extend the wall. The new wall segment with movable end will appear. If the previous wall segment was parallel to either X or Y axes, the new wall segment will be perpendicular to the previous one and the end of the new wall segment will be constrained to either X or Y axes. Press `X` or `Y` to toggle the constraint.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/extending_1.png)
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/extending_2.png)
@@ -115,9 +119,9 @@ A floor can be created only for one or more wall parts created in advance
 ### A floor for a single wall
 Select a Blender EMPTY object belonging to the wall.
 
-Press **Make a floor for the wall** button to create a floor for the wall.
+To create a floor for the wall, press **Make a floor for the wall** button in the **Prokitektura** panel located in the **Properties** area, at the bottom part of the **Object** tab.
 
-Use the following operations for complex case, e.g. a common floor for two or more walls
+Use the following operations for complex cases, e.g. a common floor for two or more walls
 
 ### Starting a floor
 Select a Blender EMPTY object belonging to a wall.
