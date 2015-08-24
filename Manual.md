@@ -119,7 +119,7 @@ A floor can be created only for one or more wall parts created in advance
 ### A floor for a single wall
 Select a Blender EMPTY object belonging to the wall.
 
-To create a floor for the wall, press **Make a floor for the wall** button in the **Prokitektura** panel located in the **Properties** area, at the bottom part of the **Object** tab.
+Press `CTRL` + `F` to create a floor for the wall. Alternatively you can press **Make a floor for the wall** button in the **Prokitektura** panel located in the **Properties** area, at the bottom part of the **Object** tab.
 
 Use the following operations for complex cases, e.g. a common floor for two or more walls
 
