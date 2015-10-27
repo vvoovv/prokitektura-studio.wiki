@@ -69,7 +69,7 @@ Set the 3D cursor to a desired location where the wall should begin. There are a
 
 Position the mouse cursor approximately at a desired location of the opposite end of the initial wall segment.
 
-Press `D` to start the wall. The initial wall segment with the movable end will appear.
+Press `CTRL` + `E` to start the wall. The initial wall segment with the movable end will appear.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_above_1.png)
 ![](https://raw.githubusercontent.com/wiki/vvoovv/prokitektura-studio/images/cursor_above_2.png)
