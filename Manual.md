@@ -1,3 +1,16 @@
+## Installation
+Install the latest version of Blender from [blender.org](http://www.blender.org/download/) if you don't have it yet.
+
+Download the latest version of the addon from [here](https://github.com/vvoovv/prokitektura-studio/archive/master.zip) and install it via the usual Blender way:
+* _File → User Preferences... → Addons → Install from File..._
+* Find the file in your file system and press _Install from File..._ button
+* Enable the addon by checking the _Enable an addon_
+* Press _Save User Settings_
+
+It's recommended to check _Auto Run Python Scripts_ option, otherwise the add-on won't work. That can be done in the following way:
+* _File → User Preferences... → File → Auto Execution_
+* Press _Save User Settings_
+
 ## General notes
 
 The main panel is located in the **Properties** area, at the bottom part of the **Scene** tab:
