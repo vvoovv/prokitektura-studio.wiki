@@ -128,10 +128,11 @@ Press `Q` to complete the wall
 ### Attaching a wall to an existing wall
 Select a Blender EMPTY object located in the middle of the wall segment, to which you would like to attach a wall. Position the mouse cursor at the appropriate side relative to the selected wall segment. Press `E`. The attached wall will appear. Position it at the desired location and press the left mouse button to fix the location. The free end of the attached wall becomes movable. Press the left mouse button to fix the end of the attached wall segment at the desired location.
 
-### Connecting an attached wall with anothe wall
+### Connecting an attached wall with another wall
 Select:
-a Blender EMPTY object located in the middle of the wall segment, to which you would like to connect an attached wall;
-a free end of the attached wall
+
+1. a Blender EMPTY object located in the middle of the wall segment, to which you would like to connect an attached wall;
+1. a free end of the attached wall
 
 Press `Q`. The attached wall will be connected perpendicularly to the target wall segment.
 
