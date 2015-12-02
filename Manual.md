@@ -141,12 +141,12 @@ Press `Q`. The attached wall will be connected perpendicularly to the target wal
 
 A floor can be created only for one or more wall parts created in advance
 
-### A floor for a single wall
-Select a Blender EMPTY object belonging to the wall.
+### A floor surrounded by walls
+Select a Blender EMPTY object that will be also shared by the floor to be created. The Blender EMPTY object should be located at the corner of a wall.
 
-Press `CTRL` + `F` to create a floor for the wall. Alternatively you can press **Make a floor for the wall** button in the **Prokitektura** panel located in the **Properties** area, at the bottom part of the **Object** tab.
+Press `CTRL` + `F` to create a floor. Alternatively you can press **Make a floor** button in the **Prokitektura** tab located in the tools panel.
 
-Use the following operations for complex cases, e.g. a common floor for two or more walls
+Use the following operations for complex cases.
 
 ### Starting a floor
 Select a Blender EMPTY object belonging to a wall.
