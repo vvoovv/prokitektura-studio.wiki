@@ -1,0 +1,14 @@
+### Profile along a path
+How to create a deformable profile along a path defined by points in a horizontal plane.
+
+A profile template should start at zero and be located in the XZ plane. The profile for each control point can be controlled by two shape keys.
+
+The first shape key for the value of 1 scales up the profile along <x> axis with the scale factor of 2.
+
+The second shape key for the value of 1 scales up the profile along <x> axis with the scale factor of sqrt(2) and rotates the profile by 45 degrees around <z> axis.
+
+Suppose, we need to position a point of the profile with default coordinates <x0>,0 at the position <x>,<y> relative to the control point. Then we need to set the following valued of the shape keys:
+
+The first shape key: t = (<x>-<x0>)/<x0>
+
+The second shape key: t = <y>/<x0>
