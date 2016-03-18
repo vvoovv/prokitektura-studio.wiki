@@ -1,3 +1,9 @@
+### Custom attributes for an EMPTY object of the wall
+
+Custom attribute | Meaning
+--- | ---
+l | The attribute defines if the EMPTY is located on the left (1)  or on the right (0) relative to the wall direction
+
 ### Profile along a path
 How to create a deformable profile along a path defined by control points in a horizontal plane.
 
