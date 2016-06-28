@@ -25,3 +25,9 @@ Suppose, we need to position a point of the profile with default coordinates \<x
 The first shape key: t = (\<x\>-\<x0\>)/\<x0\>
 
 The second shape key: t = \<y\>/\<x0\>
+
+### Shear transformation
+Suppose a vertex has two edges _e_1_ and _e_2_ with angle _alpha_ between them.
+* Orient the node along one edge, say _e_1_ (depends on orientation along the normal to the vertex)
+* Rotate the other vertex group (in our our example _e_2_) around the center of the node
+* Shear along the edge _e_1_ the cenral part of the node with the shear factor ( 1/tg(alpha/2) - 1 ). The shear center is located in the center of the node
